@@ -18,7 +18,7 @@ _"Que sida le dejas al enemigo"_
 
 ---
 
-# Mini Modifiers
+# Mini Modifiers (MVP)
 
 - **Stun/Electro:** los enemigos se quedan quietos por X segundos.
 - **Empeorar velocidad del enemigo:** la velocidad del enemigo se ve reducida.
@@ -34,7 +34,7 @@ _"Que sida le dejas al enemigo"_
 
 ---
 
-# Combos o tercera fuerza
+# Combos o tercera fuerza (MVP)
 
 - **DPS + Electro:** daño en área a todos los enemigos que están cerca del enemigo que se ve afectado por ambos modificadores.
 
