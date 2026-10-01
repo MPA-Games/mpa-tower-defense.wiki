@@ -32,6 +32,13 @@ _"Que sida le dejas al enemigo"_
 - **Greed:** Espumante/Champagne.
 - **Daño constante (DPS):** vodka/tequila/bebida que quema boca.
 
+# Modifiers FPS (MVP)
+
+- **Electro:** el movimiento del mago se ve mejorado en un X%.
+- **Empeorar velocidad del enemigo:** en un area definida alrededor del mago los enemigos se mueven en una velocidad menor.
+- **Greed:** el mago lanza un ataque doble es decir lanza dos proyectiles en lugar de uno.
+- **Daño constante (DPS):** el mago lanza una bala que explota en contacto con el enemigo.
+
 ---
 
 # Combos o tercera fuerza (MVP)
